@@ -60,11 +60,12 @@ nav a:hover {
     width: 100%;
     max-width: 1150px;
     margin: auto;
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 380px;
     align-items: center;
-    justify-content: space-between;
-    gap: 65px;
+    gap: 60px;
 }
+
 
 .hero-text {
     flex: 1;
@@ -116,9 +117,9 @@ nav a:hover {
 /* PROFILE PHOTO */
 
 .hero-image {
-    flex: 0 0 340px;
     display: flex;
     justify-content: center;
+    align-items: center;
 }
 
 .profile-pic {
