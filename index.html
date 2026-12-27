@@ -4,46 +4,306 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Aparna S. | Data Analyst Portfolio</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#f5f7fb;color:#26354b}
-header{background:#101f3d;color:white;padding:22px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-header h2{letter-spacing:1px}
-nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
-.hero{background:#101f3d;color:white;padding:100px 10%;min-height:440px}
-.hero p{color:#c4d4eb;margin:15px 0}
-.hero h1{font-size:48px;margin:15px 0}
-.hero h3{color:#9fc4f4;font-size:24px}
-.btn{display:inline-block;background:#4b83c3;color:white;padding:13px 24px;border-radius:6px;text-decoration:none;margin-top:18px}
-section{padding:65px 10%}
-h2.title{color:#142b4a;font-size:30px;margin-bottom:25px}
-.about{line-height:1.9;max-width:800px}
-.skills,.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
-.card{background:white;padding:25px;border-radius:10px;box-shadow:0 3px 15px #142b4a12}
-.card h3{color:#183b65;margin-bottom:12px}
-.card p{line-height:1.7;color:#56657a;font-size:14px}
-#projects{background:#eaf0f8}
-.contact{text-align:center;background:#101f3d;color:white}
-.contact h2{color:white}
-.contact p{margin:12px}
-footer{text-align:center;padding:20px;background:#0b172d;color:#bdc9dc;font-size:13px}
-@media(max-width:600px){
-.hero h1{font-size:34px}
-nav{margin-top:15px}
-nav a{margin:5px}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
-  .profile-pic {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f7fb;
+    color: #26354b;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #101f3d;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 28px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #8bbcff;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background: linear-gradient(120deg, #101f3d, #18365e);
+    color: white;
+    padding: 75px 10%;
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 65px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.welcome {
+    color: #8bbcff;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 54px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.hero h3 {
+    color: #9fc4f4;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    color: #d1dced;
+    margin: 12px 0;
+    max-width: 540px;
+}
+
+.btn {
+    display: inline-block;
+    background: #4b83c3;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin-top: 20px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #6ba2e8;
+    transform: translateY(-2px);
+}
+
+/* PROFILE PHOTO */
+
+.hero-image {
+    flex: 0 0 340px;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-pic {
+    width: 320px;
+    height: 390px;
     object-fit: cover;
-    border: 4px solid #ffffff;
-    margin-bottom: 20px;
+    object-position: center;
+    border-radius: 18px;
+    border: 5px solid rgba(255,255,255,0.85);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 75px 10%;
+}
+
+h2.title {
+    color: #142b4a;
+    font-size: 32px;
+    margin-bottom: 28px;
+}
+
+.about {
+    line-height: 1.9;
+    max-width: 850px;
+    color: #56657a;
+    font-size: 16px;
+}
+
+/* SKILLS */
+
+.skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(20,43,74,0.07);
+    border: 1px solid #e8edf5;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(20,43,74,0.12);
+}
+
+.card h3 {
+    color: #183b65;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.card p {
+    line-height: 1.8;
+    color: #56657a;
+    font-size: 14px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 18px;
+    color: #2769ad;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+/* PROJECTS */
+
+#projects {
+    background: #eaf0f8;
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    background: #101f3d;
+    color: white;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact p {
+    margin: 15px;
+}
+
+.contact a {
+    color: #9fc4f4;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #0b172d;
+    color: #bdc9dc;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    header {
+        justify-content: center;
+        padding: 20px 5%;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 55px 7%;
+    }
+
+    .hero-content {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .hero-text p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero h3 {
+        font-size: 22px;
+    }
+
+    .hero-image {
+        flex: auto;
+    }
+
+    .profile-pic {
+        width: 250px;
+        height: 310px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+
+    h2.title {
+        font-size: 28px;
+    }
 }
 </style>
 </head>
+
 <body>
+
+<!-- NAVIGATION -->
 
 <header>
 <nav>
@@ -55,86 +315,186 @@ nav a{margin:5px}
 </nav>
 </header>
 
-<div class="hero-content">
-    <div class="hero-text">
-        <p class="welcome">HELLO, I'M</p>
-        <h1>Aparna S.</h1>
-        <h3>Aspiring Data Analyst</h3>
-        <p>BCA Graduate | Data Analytics</p>
-        <p>Turning raw data into meaningful insights through analysis and visualization.</p>
-        <a class="btn" href="#projects">Explore My Projects</a>
+<!-- HOME / HERO -->
+
+<div class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+
+            <p class="welcome">HELLO, I'M</p>
+
+            <h1>Aparna S.</h1>
+
+            <h3>Aspiring Data Analyst</h3>
+
+            <p>BCA Graduate | Data Analytics</p>
+
+            <p>
+                Turning raw data into meaningful insights
+                through analysis and visualization.
+            </p>
+
+            <a class="btn" href="#projects">
+                Explore My Projects
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="profile.webp.jpeg"
+                alt="Aparna S. - Aspiring Data Analyst"
+                class="profile-pic"
+            >
+
+        </div>
+
     </div>
 
-    <div class="hero-image">
-        <img src="profile.webp.jpeg" alt="Aparna S.">
-    </div>
 </div>
+
+<!-- ABOUT -->
 
 <section id="about">
-<h2 class="title">About Me</h2>
-<p class="about">
-I am a BCA graduate with training in Data Analytics.
-I have developed skills in SQL, Python, Excel and Power BI.
-I enjoy exploring datasets, identifying patterns and
-presenting insights through data visualization.
-I am eager to begin my career as a Data Analyst.
-</p>
+
+    <h2 class="title">About Me</h2>
+
+    <p class="about">
+        I am a BCA graduate with training in Data Analytics.
+        I have developed skills in SQL, Python, Excel and Power BI.
+        I enjoy exploring datasets, identifying patterns and
+        presenting insights through data visualization.
+        I am eager to begin my career as a Data Analyst and
+        apply my analytical skills to real-world problems.
+    </p>
+
 </section>
+
+<!-- SKILLS -->
 
 <section id="skills">
-<h2 class="title">Technical Skills</h2>
-<div class="skills">
-<div class="card"><h3>Programming</h3><p>Python, NumPy, Pandas</p></div>
-<div class="card"><h3>Database</h3><p>SQL, MySQL</p></div>
-<div class="card"><h3>Visualization</h3><p>Power BI, Matplotlib, Seaborn</p></div>
-<div class="card"><h3>Spreadsheet</h3><p>Microsoft Excel</p></div>
-</div>
+
+    <h2 class="title">Technical Skills</h2>
+
+    <div class="skills">
+
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Python, NumPy, Pandas</p>
+        </div>
+
+        <div class="card">
+            <h3>Database</h3>
+            <p>SQL, MySQL</p>
+        </div>
+
+        <div class="card">
+            <h3>Visualization</h3>
+            <p>Power BI, Matplotlib, Seaborn</p>
+        </div>
+
+        <div class="card">
+            <h3>Spreadsheet</h3>
+            <p>Microsoft Excel</p>
+        </div>
+
+    </div>
+
 </section>
+
+<!-- PROJECTS -->
 
 <section id="projects">
-<h2 class="title">My Projects</h2>
-<div class="projects">
 
-<div class="card">
-  <h3>Airline Performance Analysis Dashboard</h3>
-  <p>Interactive Power BI dashboard analysing airline performance trends using KPI cards, charts and slicers.</p>
-  <a href="https://github.com/aparna-data/airline-performance-analysis" target="_blank">View Project</a>
-</div>
+    <h2 class="title">My Projects</h2>
 
+    <div class="projects">
 
-<div class="card">
-  <h3>Stock Market Analysis</h3>
-  <p>Analysed historical stock market data using Python, Pandas, NumPy, yfinance, Matplotlib and Seaborn. Explored stock price trends, daily returns, volatility and trading volume.</p>
-  <a href="https://github.com/aparna-data/stock-market-data-analysis" target="_blank">View Project</a>
-</div>
+        <div class="card">
 
+            <h3>Airline Performance Analysis Dashboard</h3>
 
-<div class="card">
-  <h3>Student Career Success</h3>
-  <p>Analysed student academic performance and career information using MySQL and SQL queries.</p>
-  <a href="https://github.com/aparna-data/student-career-success" target="_blank">View Project</a>
-</div>
+            <p>
+                Interactive Power BI dashboard analysing airline
+                performance trends using KPI cards, charts and slicers.
+            </p>
 
-</div>
+            <a href="https://github.com/aparna-data/airline-performance-analysis"
+               target="_blank" rel="noopener noreferrer">
+                View Project →
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Stock Market Analysis</h3>
+
+            <p>
+                Analysed historical stock market data using Python,
+                Pandas, NumPy, yfinance, Matplotlib and Seaborn.
+                Explored stock price trends, daily returns,
+                volatility and trading volume.
+            </p>
+
+            <a href="https://github.com/aparna-data/stock-market-data-analysis"
+               target="_blank" rel="noopener noreferrer">
+                View Project →
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Student Career Success</h3>
+
+            <p>
+                Analysed student academic performance and career
+                information using MySQL and SQL queries.
+            </p>
+
+            <a href="https://github.com/aparna-data/student-career-success"
+               target="_blank" rel="noopener noreferrer">
+                View Project →
+            </a>
+
+        </div>
+
+    </div>
+
 </section>
 
-<section id="contact">
-  <h2>Let's Connect</h2>
+<!-- CONTACT -->
 
-  <p>
-    Email:
-    <a href="mailto:aparnaanilkumar26@gmail.com">YOUR_EMAIL@gmail.com</a>
-  </p>
+<section id="contact" class="contact">
 
-  <p>
-    GitHub:
-    <a href="https://github.com/aparna-data" target="_blank">
-      github.com/aparna-data
-    </a>
-  </p>
+    <h2>Let's Connect</h2>
+
+    <p>
+        Email:
+        <a href="mailto:aparnaanilkumar26@gmail.com">
+            aparnaanilkumar26@gmail.com
+        </a>
+    </p>
+
+    <p>
+        GitHub:
+        <a href="https://github.com/aparna-data"
+           target="_blank" rel="noopener noreferrer">
+            github.com/aparna-data
+        </a>
+    </p>
+
 </section>
 
-<footer>© 2026 Aparna S. | Data Analyst Portfolio</footer>
+<!-- FOOTER -->
+
+<footer>
+    © 2026 Aparna S. | Data Analyst Portfolio
+</footer>
 
 </body>
 </html>
